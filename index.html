@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Q1
+      let student = {
+        name: "Muhammad",
+        age: 18,
+        city: "Sukkur",
+      };
+
+      console.log(student.name);
+      console.log(student["age"]);
+
+      // Q2
+
+      let employees = [
+        {
+          name: "muhammad",
+          department: "CS",
+          salary: "100K",
+        },
+        {
+          name: "mujtaba",
+          department: "IT",
+          salary: "90K",
+        },
+        {
+          name: "ali",
+          department: "HR",
+          salary: "80K",
+        },
+      ];
+
+      console.log(employees[1].name);
+      console.log(employees[1].salary);
+
+      // Q3
+
+      let product = {
+        title: "facewash",
+        price: 2000,
+        category: "cosmetic",
+      };
+      for (let key in product) {
+        console.log(key + " : " + product[key]);
+      }
+
+      //   Q4
+
+      let user = {
+        name: "Ali",
+        email: "ali@li",
+        skill: ["html", "css", "js", "github"],
+      };
+
+      console.log(user.skill[0]);
+      console.log(user.skill[3]);
+
+      // Q5
+
+      let cars = {
+        brand: "toyota",
+        model: "corolla",
+        year: "2022",
+        color: "black",
+      };
+      let keys = Object.keys(cars);
+      let count = Object.keys(cars).length;
+      for (let k of keys) {
+        console.log(k);
+      }
+      console.log(count);
+
+      //   Q6
+
+      let books = {
+        title: "peer-e-kamil",
+        price: 2000,
+        author:"unknown"
+      };
+      let values = Object.values(books);
+      for (let v of values) {
+        console.log(v);
+      }
+
+    //   Q7
+
+     let order = {
+        orderId:1,
+        customerName: "ali",
+        totalAmount:200
+      };
+
+      document.write(JSON.stringify(order))
+
+
+
+    // Q9
+
+    let company ={
+        companyName:"Microsoft",
+        location:"NY",
+        empl:["muhammad","raza","siddiqui"]
+    }
+
+    console.log(company.companyName +" "+ company.empl)
+
+
+
+
+
+
+
+
+    </script>
+  </body>
+</html>
